@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.notebooks/.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.pkl
+.DS_Store
+Thumbs.db
